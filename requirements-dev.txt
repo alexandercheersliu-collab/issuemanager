@@ -1,8 +1,8 @@
 -r requirements.txt
 
-pytest>=9.1.1
-ruff>=0.16.10
-pytest-cov
+pytest>=9.2.0
+ruff>=0.17.5
+pytest-cov>=7.1.0
 locust>=2.46.0
-playwright>=1.65.0
+playwright>=1.65.2
 psutil>=7.2.2

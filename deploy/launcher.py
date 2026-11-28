@@ -289,6 +289,7 @@ def main() -> None:
         "server.port": 8501,
         "server.address": "0.0.0.0",
         "server.headless": True,
+        "server.enableStaticServing": True,
         "browser.gatherUsageStats": False,
         "global.developmentMode": False,
     }
