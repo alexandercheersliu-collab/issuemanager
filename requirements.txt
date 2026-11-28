@@ -2,41 +2,41 @@
 # Python >= 3.10
 
 # Web 框架
-streamlit>=1.65
+streamlit>=1.65.0
 streamlit-antd-components>=0.3.2
 plotly>=7.1.0
-networkx>=3.0            # 知识图谱力导向布局（spring_layout）
+networkx>=3.4.2           # 知识图谱力导向布局（spring_layout）
 
 # REST API 网关（多端复用）
-fastapi>=0.141.1
-uvicorn[standard]>=0.53.0
+fastapi>=0.162.5
+uvicorn[standard]>=0.54.0
 python-multipart>=0.0.32
-PyJWT>=2.8
+PyJWT>=2.15.1
 
 # 数据层
-sqlalchemy>=2.0.30
-pydantic>=2.13.5
+sqlalchemy>=2.0.57
+pydantic>=2.14.3
 pydantic-settings>=2.15.0
-python-dotenv>=1.2.3
+python-dotenv>=1.2.4
 
 # 认证
 bcrypt>=5.0.0
 
 # AI 提供商
-openai>=1.40            # OpenAI 兼容接入（SiliconFlow / Qwen / GLM / DeepSeek / Ollama ...）
-google-genai>=2.23.0       # Gemini（新一代统一 SDK）
-mcp>=1.2                # MCP Server：让 Claude Desktop / Cursor 等客户端调用错题本
+openai>=3.51.0           # OpenAI 兼容接入（SiliconFlow / Qwen / GLM / DeepSeek / Ollama ...）
+google-genai>=2.33.0       # Gemini（新一代统一 SDK）
+mcp>=2.3.0              # MCP Server：让 Claude Desktop / Cursor 等客户端调用错题本
 
 # RAG 向量检索
-chromadb>=0.5.15
-socksio>=1.0            # httpx SOCKS 代理支持（ALL_PROXY=socks5://... 环境下下载嵌入模型必需）
+chromadb>=1.5.9
+socksio>=1.0.0            # httpx SOCKS 代理支持（ALL_PROXY=socks5://... 环境下下载嵌入模型必需）
 
 # 文档与图像
-python-docx>=1.1
-pymupdf>=1.24          # PDF 解析与逐页渲染（整卷导入）
-Pillow>=10.3
-reportlab>=4.0
-alembic>=1.13
+python-docx>=1.2.0
+pymupdf>=1.28.2          # PDF 解析与逐页渲染（整卷导入）
+Pillow>=12.3.0
+reportlab>=5.1.0
+alembic>=1.20.1
 
 # TikZ 几何图需要外部 TinyTeX / TeX Live 2026（不是 pip 依赖）。
 # 顶层宏包见 deploy/tinytex-requirements.txt；运行 scripts/install_tinytex.py 自动配置。
