@@ -15,7 +15,7 @@ PyJWT>=2.15.1
 
 # 数据层
 sqlalchemy>=2.0.57
-pydantic>=2.14.3
+pydantic>=2.14.4
 pydantic-settings>=2.15.0
 python-dotenv>=1.2.4
 
